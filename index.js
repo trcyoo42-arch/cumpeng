@@ -1,2 +1,2 @@
 selamat datang teman-teman
-
+Allahuakbarrrrrrrrrrrrrrrrrrrrrrrrrrrrr
